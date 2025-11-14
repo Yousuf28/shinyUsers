@@ -1,0 +1,20 @@
+Package: shinyUsers
+Title: See your shiny app usage
+Version: 0.0.0.9000
+Authors@R: 
+    person("Md Yousuf", "Ali", , "MdYousuf.Ali@fda.hhs.gov", role = c("aut", "cre"))
+Description: What the package does (one paragraph).
+License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
+    license
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Imports: 
+    connectapi,
+    data.table,
+    dplyr,
+    ggplot2,
+    gt,
+    plotly,
+    shiny,
+    tidyr
